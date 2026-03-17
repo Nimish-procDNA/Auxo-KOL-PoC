@@ -1,0 +1,121 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 210 20% 98%;
+    --foreground: 210 30% 12%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 210 30% 12%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 210 30% 12%;
+
+    --primary: 213 85% 35%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 213 30% 92%;
+    --secondary-foreground: 213 70% 25%;
+
+    --muted: 210 20% 95%;
+    --muted-foreground: 210 10% 45%;
+
+    --accent: 213 60% 45%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 210 20% 88%;
+    --input: 210 20% 88%;
+    --ring: 213 85% 35%;
+
+    --radius: 0.5rem;
+
+    --kol-blue: 213 85% 35%;
+    --kol-blue-light: 213 60% 50%;
+    --kol-blue-dark: 213 80% 20%;
+    --kol-teal: 185 60% 40%;
+    --kol-emerald: 160 50% 45%;
+    --kol-orange: 25 90% 55%;
+    --kol-red: 0 70% 55%;
+    --kol-purple: 270 50% 55%;
+    --kol-gold: 42 85% 55%;
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 213 85% 35%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 213 30% 95%;
+    --sidebar-accent-foreground: 213 70% 25%;
+    --sidebar-border: 210 20% 88%;
+    --sidebar-ring: 213 85% 35%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    font-family: 'Inter', sans-serif;
+  }
+}
+
+@layer utilities {
+  .kol-gradient {
+    background: linear-gradient(135deg, hsl(213 85% 35%), hsl(213 60% 50%));
+  }
+  .kol-gradient-dark {
+    background: linear-gradient(135deg, hsl(213 80% 20%), hsl(213 85% 35%));
+  }
+  .glass-card {
+    background: hsla(0, 0%, 100%, 0.85);
+    backdrop-filter: blur(12px);
+    border: 1px solid hsla(210, 20%, 88%, 0.6);
+  }
+  .text-kol-blue {
+    color: hsl(213 85% 35%);
+  }
+  .bg-kol-blue {
+    background-color: hsl(213 85% 35%);
+  }
+  .bg-kol-blue-light {
+    background-color: hsl(213 60% 50%);
+  }
+  .border-kol-blue {
+    border-color: hsl(213 85% 35%);
+  }
+  .bg-kol-emerald {
+    background-color: hsl(160 50% 45%);
+  }
+  .bg-kol-orange {
+    background-color: hsl(25 90% 55%);
+  }
+  .bg-kol-gold {
+    background-color: hsl(42 85% 55%);
+  }
+  .bg-kol-teal {
+    background-color: hsl(185 60% 40%);
+  }
+  .bg-kol-purple {
+    background-color: hsl(270 50% 55%);
+  }
+  .text-kol-emerald {
+    color: hsl(160 50% 45%);
+  }
+  .text-kol-gold {
+    color: hsl(42 85% 55%);
+  }
+  .border-kol-emerald\/30 {
+    border-color: hsla(160, 50%, 45%, 0.3);
+  }
+  .border-kol-gold\/30 {
+    border-color: hsla(42, 85%, 55%, 0.3);
+  }
+}
